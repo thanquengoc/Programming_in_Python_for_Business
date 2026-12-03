@@ -1,7 +1,7 @@
 # 🐍 Programming in Python for Business (MIS 301)
 
 > Group coursework for **MIS 301: Programming in Python for Business** at Becamex Business School, Eastern International University (EIU), Quarter 1, 2025/2026.
-> Lecturers: Ms. Bui Nguyen Minh Ngoc & Mr. Nguyen Tien Phat · **Group 1**
+**Group 1**
 
 This repository contains two projects:
 
